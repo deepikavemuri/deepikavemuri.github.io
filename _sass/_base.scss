@@ -922,6 +922,15 @@ footer.sticky-bottom {
         font-size: 1.05rem;
         line-height: 1.35;
         margin-bottom: 0.25rem;
+
+        a {
+          color: var(--global-text-color);
+
+          &:hover {
+            color: var(--global-theme-color);
+            text-decoration: none;
+          }
+        }
       }
 
       .author {
