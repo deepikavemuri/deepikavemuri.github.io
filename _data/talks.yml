@@ -4,9 +4,10 @@
 #   url:       link to the recording or slides (required)
 #   event:     where the talk was given (optional)
 #   event_url: link for the event (optional)
-#   date:      e.g. "Dec 2026" (optional)
+#   date:      e.g. "Sept 2026", shown on the right (optional)
 
 - title: Formal Concept Lattices are Good Semantic Scaffolds for Concept-Based Learning
   url: https://www.youtube.com/watch?v=HLItc-kRofE&t=248s
   event: Interpretable Deep Learning Seminar Series
   event_url: https://interpretabledeeplearning.github.io/
+  date: Sept 2026

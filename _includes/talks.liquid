@@ -2,21 +2,25 @@
   <ol class="bibliography">
     {% for talk in site.data.talks %}
       <li>
-        <div class="title">
-          <a href="{{ talk.url }}" target="_blank" rel="noopener noreferrer">{{ talk.title }}</a>
-        </div>
-        {% if talk.event or talk.date %}
-          <div class="periodical">
+        <div class="talk-row">
+          <div class="talk-main">
+            <div class="title">
+              <a href="{{ talk.url }}" target="_blank" rel="noopener noreferrer">{{ talk.title }}</a>
+            </div>
             {% if talk.event %}
-              {% if talk.event_url %}
-                <a href="{{ talk.event_url }}" target="_blank" rel="noopener noreferrer"><em>{{ talk.event }}</em></a>
-              {% else %}
-                <em>{{ talk.event }}</em>
-              {% endif %}
+              <div class="periodical">
+                {% if talk.event_url %}
+                  <a href="{{ talk.event_url }}" target="_blank" rel="noopener noreferrer"><em>{{ talk.event }}</em></a>
+                {% else %}
+                  <em>{{ talk.event }}</em>
+                {% endif %}
+              </div>
             {% endif %}
-            {% if talk.event and talk.date %}, {% endif %}{{ talk.date }}
           </div>
-        {% endif %}
+          {% if talk.date %}
+            <div class="talk-date">{{ talk.date }}</div>
+          {% endif %}
+        </div>
       </li>
     {% endfor %}
   </ol>

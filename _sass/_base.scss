@@ -1614,3 +1614,25 @@ figure.cover {
     color: #23212d !important;
   }
 }
+
+// Talks (home page)
+.publications.talks {
+  .talk-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1.5rem;
+  }
+
+  .talk-main {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .talk-date {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 0.92rem;
+    color: var(--global-text-color-light);
+  }
+}
