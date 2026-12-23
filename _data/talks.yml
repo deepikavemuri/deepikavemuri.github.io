@@ -1,0 +1,12 @@
+# Talks shown in the "Talks" section of the home page, in the order listed here (newest first).
+# Fields:
+#   title:     talk title (required)
+#   url:       link to the recording or slides (required)
+#   event:     where the talk was given (optional)
+#   event_url: link for the event (optional)
+#   date:      e.g. "Dec 2026" (optional)
+
+- title: Formal Concept Lattices are Good Semantic Scaffolds for Concept-Based Learning
+  url: https://www.youtube.com/watch?v=HLItc-kRofE&t=248s
+  event: Interpretable Deep Learning Seminar Series
+  event_url: https://interpretabledeeplearning.github.io/

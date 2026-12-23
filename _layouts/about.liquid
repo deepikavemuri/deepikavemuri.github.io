@@ -75,6 +75,14 @@ layout: default
       </div>
     {% endif %}
 
+    <!-- Talks -->
+    {% if page.talks and site.data.talks %}
+      <div style="margin-top: 3rem;">
+        <h2>Talks</h2>
+        {% include talks.liquid %}
+      </div>
+    {% endif %}
+
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
       {% include newsletter.liquid center=true %}
     {% endif %}

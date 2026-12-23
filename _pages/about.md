@@ -14,6 +14,7 @@ profile:
   #   <p>IIT Hyderabad, India</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
+talks: true # includes the talks listed in _data/talks.yml
 social: true # includes social icons at the bottom of the page
 
 announcements:
